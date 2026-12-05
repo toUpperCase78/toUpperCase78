@@ -2,18 +2,18 @@
 
 I'm an enthusiast of **data science, data visualization, machine/deep learning, computer vision, web programming (backend)**, and **artificial intelligence (AI)**. Though it's a long journey to master everything thoroughly, I'm still eager to read, code and learn new things as much as I can every day.
 
-### What have I've accomplished so far in recent years
+## Here are my accomplishments in recent years
 
-* **Software:** Nearest neighbor simulations for proximity queries on two-dimensional surface _(more different types will be uploaded here in the future)_
-* **Data Science:** Data exploration (EDA) on selected datasets; feature engineering, data manipulation, wrangling, cleaning, visualization for gaining many insights.
-* **Machine Learning:** Train many different classification and regression models and used them to predict values (e.g. yearly salaries based on the personal attributes), later measured their performance & accuracy w.r.t. well-known metrics.
+* **Software:** Nearest neighbor simulations for proximity queries on two-dimensional surface (implemented both in Java and Python) _(more different types will be uploaded here in the future)_
+* **Data Science:** Exploratory Data Analysis (EDA) on datasets; feature engineering, data manipulation, wrangling, cleaning, visualization for gaining many insights.
+* **Machine Learning:** Train different classification and regression models and used them to predict values (e.g. yearly salaries based on the personal attributes), later measured their performance & accuracy w.r.t. well-known metrics.
 * **Explainable AI:** Attempting to interrept (AI) models' execution steps with the tools that enable the explanation, such as LIME & SHAP.
 * **Image Processing:** Image manipulations, object tracking, human pose estimation, gesture recognition _(such repos will be uploaded here in the future)_
 * **Web Programming:** Understanding how frontend/backend sides are working together in a modern web application. Focused on **backend** side, uitlizing Natural Language Processing (NLP) in the most efficient way, also machine learning models when necessary. Furthermore, retrieving data accurately from database system with somewhat complex queries. Furthermore, this includes Python projects _(Django)_ for different development experiences.
 
-Recently, my focus is shifting into _Artificial Intelligence (AI)_ technologies. Hopefully, I'll be able to build my own AI-powered projects, with **RAGs, MCPs, agents, n8n**; whatever possible.
+Nowadays, my focus is shifting into _Artificial Intelligence (AI)_ technologies. Hopefully, I'll be able to build my own AI-powered projects, with **RAGs, MCPs, agents**; whatever possible.
 
-_With my programming experience for over a decade, I'm planning to present my projects here with passion!_
+_With my programming experience for over a decade, I'm ready to present my projects here with passion!_
 
 <!--
 In the branch of Computer Science, I'm heavily interested in **Data Science**. In today's world, vast amount of data is being produced every day in digital environment and in the meantime, analyses should be performed in order to reveal valuable knowledge. Furthermore, the most optimal time and space complexities for the methods are necessary for fulfilling the needs efficiently; that's why, it is vital to get the hang of the state-of-the-art techniques, especially to conquer **Big Data**.
@@ -35,6 +35,7 @@ _Of course, this will not be limited to just aforementioned topics above! Beside
 [![CodeWars](codewars_logo_small.png)](https://www.codewars.com/users/toUpperCase78)
 [![HackerRank](hackerrank_logo_small.png)](https://www.hackerrank.com/toUpperCase78)
 [![CodinGame](codingame_logo_small.png)](https://www.codingame.com/profile/85ffd602b2b991610a0f9bb50c44b8f04451631)
+[![SoloLearn](sololearn_logo_small.png)](https://www.sololearn.com/en/profile/17047100)
 
 [![Yigit's GitHub stats](https://github-readme-stats.vercel.app/api?username=toUpperCase78&theme=dark&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
 
